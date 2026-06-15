@@ -1,0 +1,222 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fundo suave */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f0f8ea 0%, #e3f2d8 100%);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #2b3b23;
+}
+
+/* CABEÇALHO */
+header {
+    background: #438a56;
+    box-shadow: 0 2px 10px rgba(67, 138, 86, 0.12);
+}
+
+.container-header {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1.2rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.7em;
+}
+
+.logo img {
+    width: 42px;
+    height: 42px;
+}
+
+.logo span {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #fffbe6;
+    letter-spacing: 1.5px;
+    text-shadow: 0 1px 4px rgba(67,138,86,0.15);
+}
+
+nav a {
+    color: #fffbe6;
+    text-decoration: none;
+    margin-left: 1.5em;
+    font-weight: 500;
+    font-size: 1.08rem;
+    padding: 0.4em 0.9em;
+    border-radius: 6px;
+    transition: background 0.2s, color 0.2s;
+}
+
+nav a:hover {
+    background: rgba(255,255,255,0.15);
+    color: #2b3b23;
+}
+
+/* HERO (banner inicial) */
+.hero {
+    text-align: center;
+    padding: 3rem 1.2rem 1.8rem 1.2rem;
+}
+
+.hero h1 {
+    font-size: 2.3rem;
+    color: #357a38;
+    margin-bottom: 0.6em;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.15rem;
+    color: #5a7a4b;
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+/* CARDS CONTAINER */
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.2rem;
+    justify-content: center;
+    margin: 2.5rem 0 2.2rem 0;
+}
+
+.card {
+    background: #fffdf6;
+    border-radius: 18px;
+    box-shadow: 0 4px 18px rgba(67, 138, 86, 0.12);
+    padding: 1.7rem 1.5rem 1.4rem 1.5rem;
+    width: 280px;
+    min-height: 240px;
+    transition: transform 0.18s, box-shadow 0.18s;
+    border: 2px solid #e6f0d9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 8px 28px rgba(67, 138, 86, 0.18);
+    border-color: #b7df8a;
+}
+
+.card-icon {
+    width: 62px;
+    height: 62px;
+    margin-bottom: 0.8em;
+    opacity: 0.88;
+}
+
+.card h3 {
+    color: #438a56;
+    margin-bottom: 0.6em;
+    font-size: 1.25rem;
+}
+
+.card p {
+    text-align: center;
+    font-size: 1rem;
+    color: #3a5a2e;
+    line-height: 1.65;
+}
+
+/* DICAS */
+.dicas-section {
+    background: #f7ffe7;
+    border-radius: 14px;
+    padding: 2rem 1.4rem;
+    margin: 2rem 0;
+    box-shadow: 0 2px 10px rgba(192, 227, 146, 0.12);
+}
+
+.dicas-section h2 {
+    color: #5a7a4b;
+    margin-bottom: 1em;
+    text-align: center;
+}
+
+.dicas-list {
+    max-width: 500px;
+    margin: 0 auto;
+    list-style: "🟢 ";
+}
+
+.dicas-list li {
+    margin-bottom: 0.7em;
+    padding-left: 0.5em;
+    font-size: 1.03rem;
+    text-align: left;
+}
+
+/* SOBRE */
+.sobre-section {
+    margin-top: 2rem;
+    padding: 1.6rem 1.2rem;
+    background: #eaf7ea;
+    border-radius: 12px;
+    box-shadow: 0 1px 6px rgba(67,138,86,0.07);
+}
+
+.sobre-section h2 {
+    color: #357a38;
+    margin-bottom: 0.8em;
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    background: #2b3b23;
+    color: #b7c9b6;
+    padding: 1.1em 0;
+    font-size: 0.98rem;
+    margin-top: 2rem;
+    border-radius: 12px 12px 0 0;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 900px) {
+    .cards-container {
+        gap: 1.4rem;
+    }
+    .card {
+        width: 230px;
+        min-height: 210px;
+        padding: 1.2rem 0.8rem;
+    }
+}
+
+@media (max-width: 650px) {
+    .container-header {
+        flex-direction: column;
+        gap: 0.8em;
+        align-items: flex-start;
+    }
+    .hero {
+        padding: 2rem 0.7rem 1rem 0.7rem;
+    }
+    .cards-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.2rem;
+    }
+    .card {
+        width: 92vw;
+        max-width: 340px;
+    }
+    .dicas-section, .sobre-section {
+        padding: 1.1rem 0.6rem;
+    }
+}
